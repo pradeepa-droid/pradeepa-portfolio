@@ -1,0 +1,255 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: lavender;
+    color: #333333;
+}
+
+.header {
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #7042A0;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    flex-direction: row;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+
+}
+
+.nav a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #9370DB;
+}
+
+.home{
+    min-height: 70vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 10%;
+    gap: 40px;
+    background-attachment: #F5F0FF;
+}
+
+.home-content{
+    max-width: 750px;
+}
+.home h1 {
+    color: #7042A0;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.home h2 {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+
+}
+.home p{
+     color: #555555;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.home a{
+    color: #7042A0;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.home img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    transition: 0.3s ease;
+}
+.home img:hover{
+    transform:scale(1.1);
+    box-shadow: 0 8px 20px rgba(112,66,160,0.3)
+}
+
+.about {
+    background-color: white;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.about h2 {
+    color: #7042A0;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+    color: #333333;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+}
+
+.skills {
+    background-color: white;
+    color: #7042A0;
+    padding: 100px 10%;
+    min-height: 350px;
+    text-align: center;
+}
+.skills h2{
+    color: #7042A0;
+    font-size: 32px;
+    margin-bottom: 40px;
+    align-items: center;
+}
+.skill{
+    background-color: white;
+    color: #7042A0;
+    padding: 20px 35px;
+    border-radius: 12px;
+    font-size: 18px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.skill:hover{
+    background-color: #7042A0;
+    color: white;
+    transform: translateY(-5px);
+}
+.projects {
+    background-color: white;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.projects h2 {
+    color: #7042A0;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    background-color: #F5F0FF;
+    padding: 25px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: #7042A0;
+    margin-bottom: 12px;
+}
+
+.project-card h4 {
+    color: #7042A0;
+    margin-top: 15px;
+}
+
+.project-card p {
+    color: #333333;
+    line-height: 1.6;
+}
+
+
+.contact {
+    background-color: white;
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #7042A0;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.contact-info {
+    margin-top: 30px;
+}
+
+.contact-info a {
+    color: #7042A0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-info a:hover {
+    color: #9370DB;
+}
+
+.footer {
+    background-color: #7042A0;
+    color: white;
+    text-align: center;
+    padding: 25px 10%;
+}
+
+.footer p {
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+section{
+    scroll-margin-top: 90px;
+}
